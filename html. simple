@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="simple.css">
+    <title>Document</title>
+    
+</head>
+<body>
+   <div class="div1">
+     <h1 class="title">Edit profile</h1>
+     <hr>
+     <label class="gmail">Enter Gmail ID (gmail id is prefered):</label><br>
+     <input type="email"><br>
+     <lable class="re-entergmail">Re-Enter Gamil ID(gamil id is prefered):</lable>
+     <input type="email"><br>
+     <lable class="name">Name*</lable>
+     <input type="text"><br>
+     <lable class="email">Email Address*</lable>
+     <input type="email"><br>
+     <lable class="id Nmid">UserName*</lable>
+     <input type="numbertext"><br>
+     <lable class="collage">Collage*</lable>
+     <input type="text"><br>
+     <lable class="university">University*</lable>
+     <input type="text"><br>
+     <lable class="department">Department*</lable>
+     <input type="text"><br>
+     </hr>
+  </div>
+</body>
+</html>
